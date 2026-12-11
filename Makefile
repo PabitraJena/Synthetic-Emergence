@@ -2,7 +2,7 @@ CC = gcc
 CFLAGS = -Wall -Wextra -std=c11 -O2
 LIBS = -lraylib -lopengl32 -lgdi32 -lwinmm -lm
 
-SRC = brians_brain.c
+SRC = wolfram_rule_30.c
 OUT = a.exe
 
 all:
